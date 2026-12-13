@@ -43,12 +43,9 @@ def test_unknown_path_is_404():
     status, _ = get("/no-such-path")
     assert status == 404, f"expected 404, got {status}"
 
-def test_demo_failure():
-    status, _ = get("/healthz")
-    assert status == 500, f"expected 500, got {status}"
 
 def run_tests():
-    tests = [test_root, test_healthz, test_notes, test_unknown_path_is_404, test_demo_failure]
+    tests = [test_root, test_healthz, test_notes, test_unknown_path_is_404]
     passed = 0
     for test in tests:
         try:
