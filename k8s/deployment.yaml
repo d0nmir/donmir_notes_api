@@ -21,7 +21,7 @@ spec:
         runAsUser: 10001
       containers:
         - name: notes
-          image: ghcr.io/d0nmir/donmir_notes_api:a3fa17bf9a369bcefb6a244c1a153c30373a0a2e
+          image: ghcr.io/d0nmir/donmir_notes_api:7b94bea1decae4bdbd8bd1d19d60db07d8efb86d
           envFrom:
             - configMapRef:
                 name: notes-config
