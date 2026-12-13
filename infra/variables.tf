@@ -14,7 +14,7 @@ variable "internal_port" {
 variable "host_port" {
   description = "The port on my laptop: http://localhost:<host_port>/healthz"
   type        = number
-  default     = 8080
+  default     = 18081
 }
 
 variable "restart_policy" {
